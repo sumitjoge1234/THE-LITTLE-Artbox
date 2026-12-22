@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | THE LITTLE Artbox</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+<div class="topbar">✦ Orders confirmed directly on WhatsApp ✦</div>
+<header class="navbar"><a class="logo" href="../index.html">THE LITTLE <span>Artbox</span></a>
+<nav><a href="../index.html">Home</a><a href="../shop.html">Shop</a><a href="../user/dashboard.html">My Orders</a></nav>
+<div class="nav-actions"><a href="../user/dashboard.html" title="My account" aria-label="My account">♙</a><a href="../cart.html" title="Cart" aria-label="Cart">🛒 <span id="cart-count">0</span></a></div></header>
+
+<main class="auth-bg">
+  <section class="auth-card">
+    <a class="logo" href="../index.html">THE LITTLE <span>Artbox</span></a>
+    <div class="tabs-2">
+      <button type="button" data-mode="login" class="active">Login</button>
+      <button type="button" data-mode="register">Create account</button>
+    </div>
+    <form id="auth-form">
+      <div id="register-only" style="display:none">
+        <label>Full name</label><input name="name" placeholder="Your name">
+        <label>Phone</label><input name="phone" placeholder="10-digit mobile">
+      </div>
+      <label>Email</label><input type="email" name="email" required placeholder="you@example.com">
+      <label>Password</label><input type="password" name="password" minlength="6" required placeholder="At least 6 characters">
+      <p id="auth-msg" class="small-print" style="min-height:20px"></p>
+      <button class="btn-pink btn block" id="submit-btn" type="submit">Login</button>
+    </form>
+    <a class="back-link" href="../index.html">← Back to website</a>
+  </section>
+</main>
+<footer><div class="copyright">© 2026 THE LITTLE Artbox · Bring Home Happiness</div></footer>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/login.js"></script>
+</body>
+</html>

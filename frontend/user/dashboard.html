@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Account | THE LITTLE Artbox</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+
+</head>
+<body>
+<div class="topbar">✦ Orders confirmed directly on WhatsApp ✦</div>
+<header class="navbar"><a class="logo" href="../index.html">THE LITTLE <span>Artbox</span></a>
+<nav><a href="../index.html">Home</a><a href="../shop.html">Shop</a><a href="../user/dashboard.html">My Orders</a></nav>
+<div class="nav-actions"><a href="../user/dashboard.html" title="My account" aria-label="My account">♙</a><a href="../cart.html" title="Cart" aria-label="Cart">🛒 <span id="cart-count">0</span></a></div></header>
+
+<main class="section" style="max-width:960px;margin:auto">
+  <div class="acc-head">
+    <div><h1 id="profile-name">My Account</h1><p class="muted" id="profile-email"></p></div>
+    <button class="link-btn" id="logout-btn" type="button">Logout</button>
+  </div>
+  <div class="tabs-2">
+    <button type="button" data-tab="orders" class="active">My Orders</button>
+    <button type="button" data-tab="addresses">Addresses</button>
+  </div>
+
+  <section data-panel="orders"><div id="orders-list"></div></section>
+
+  <section data-panel="addresses" style="display:none">
+    <div class="box">
+      <h3 class="box-title">Saved addresses</h3>
+      <div id="addr-list"></div>
+    </div>
+    <div class="box" style="margin-top:18px">
+      <h3 class="box-title">Add a new address</h3>
+      <form id="new-addr-form" class="form-grid">
+        <input name="fullName" placeholder="Full name" required>
+        <input name="phone" placeholder="Phone number" required>
+        <input name="line1" class="wide" placeholder="House no., building, street" required>
+        <input name="line2" class="wide" placeholder="Landmark (optional)">
+        <input name="city" placeholder="City" required>
+        <input name="state" placeholder="State" required>
+        <input name="pincode" placeholder="Pincode" pattern="[0-9]{6}" required>
+        <button class="btn-pink btn wide" type="submit">Save address</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="copyright">© 2026 THE LITTLE Artbox · Bring Home Happiness</div></footer>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/cart.js"></script>
+<script src="../assets/js/dashboard.js"></script>
+</body>
+</html>

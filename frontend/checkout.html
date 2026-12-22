@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout | THE LITTLE Artbox</title>
+<link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<body>
+<div class="topbar">✦ Orders confirmed directly on WhatsApp ✦</div>
+<header class="navbar"><a class="logo" href="index.html">THE LITTLE <span>Artbox</span></a>
+<nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="user/dashboard.html">My Orders</a></nav>
+<div class="nav-actions"><a href="user/dashboard.html" title="My account" aria-label="My account">♙</a><a href="cart.html" title="Cart" aria-label="Cart">🛒 <span id="cart-count">0</span></a></div></header>
+
+<main class="section" style="max-width:1100px;margin:auto">
+  <div class="section-heading"><span>✿</span><h2>Checkout</h2><span>✿</span></div>
+  <div id="checkout-box">
+    <div id="checkout-error" class="form-error" style="display:none"></div>
+    <div class="checkout-grid">
+      <div>
+        <section class="box">
+          <h3 class="box-title">1. Delivery address</h3>
+          <div id="addr-list"></div>
+          <div id="addr-add-box" class="addr-form" style="display:none">
+            <form id="addr-form" class="form-grid">
+              <input name="fullName" placeholder="Full name" required>
+              <input name="phone" placeholder="Phone number" required>
+              <input name="line1" class="wide" placeholder="House no., building, street" required>
+              <input name="line2" class="wide" placeholder="Landmark (optional)">
+              <input name="city" placeholder="City" required>
+              <input name="state" placeholder="State" required>
+              <input name="pincode" placeholder="Pincode (6 digits)" pattern="[0-9]{6}" required>
+              <button class="btn-pink btn wide" type="submit">Save address</button>
+            </form>
+          </div>
+        </section>
+
+        <section class="box">
+          <h3 class="box-title">2. Payment method</h3>
+          <label class="pay-opt"><input type="radio" name="pay" value="COD" checked> Cash on Delivery</label>
+          <!-- <label class="pay-opt"><input type="radio" name="pay" value="UPI"> UPI</label>
+          <label class="pay-opt"><input type="radio" name="pay" value="CARD"> Credit / Debit card</label>
+          <label class="pay-opt"><input type="radio" name="pay" value="NETBANKING"> Net banking</label> -->
+        </section>
+      </div>
+
+      <aside class="box summary">
+        <h3 class="box-title">3. Order summary</h3>
+        <div id="summary-items"></div>
+        <div class="row"><span>Subtotal</span><span id="sum-sub"></span></div>
+        <div class="row"><span>Delivery</span><span id="sum-ship"></span></div>
+        <div class="row total"><span>Order total</span><span id="sum-total"></span></div>
+        <button class="btn-pink btn block" id="place-btn" type="button">Place your order</button>
+        <p class="muted small-print">By placing your order you agree to our return and delivery policies.</p>
+      </aside>
+    </div>
+  </div>
+</main>
+<footer><div class="copyright">© 2026 THE LITTLE Artbox · Bring Home Happiness</div></footer>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/checkout.js"></script>
+</body>
+</html>
