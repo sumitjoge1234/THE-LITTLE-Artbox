@@ -5,7 +5,7 @@
 
 const CHUMBAK = {
     // Backend URL. Local: http://localhost:5000  |  Live: your Render/hosting URL (no slash at the end)
-    API_BASE: "http://localhost:5000",
+   API_BASE: "https://YOUR-RENDER-APP.onrender.com",
 
     // WhatsApp number with country code, digits only
     WHATSAPP_NUMBER: "918263089641",
