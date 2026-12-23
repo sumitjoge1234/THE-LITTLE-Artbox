@@ -8,7 +8,7 @@
 // API CONFIGURATION
 // ==========================================
 
-const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL = "https://the-little-artbox-3.onrender.com";
 
 const API = API_BASE_URL + "/api";
 const UPLOAD_URL = API_BASE_URL + "/uploads/";
